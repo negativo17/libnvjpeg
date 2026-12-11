@@ -6,7 +6,7 @@
 
 Name:           libnvjpeg
 Epoch:          1
-Version:        13.3.2.43
+Version:        13.3.3.94
 Release:        1%{?dist}
 Summary:        CUDA NVIDIA JPEG decoder (nvJPEG)
 License:        CUDA Toolkit
@@ -80,6 +80,9 @@ sed -i \
 %{_libdir}/libnvjpeg_static.a
 
 %changelog
+* Fri Dec 11 2026 Simone Caronni <negativo17@gmail.com> - 1:13.3.3.94-1
+- Update to 13.3.3.94.
+
 * Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.3.2.43-1
 - Update to 13.3.2.43.
 
